@@ -1,0 +1,26 @@
+{
+  "name": "sharedex",
+  "version": "0.1.0",
+  "description": "Share local project instructions, handoffs and memory between Claude Code and Codex.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "sharedex": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "hook.mjs",
+    "install.mjs",
+    "io.mjs",
+    "project.mjs",
+    "templates/AGENTS.md",
+    "templates/HANDOFF.md",
+    "templates/MEMORY.md",
+    "README.md",
+    "LICENSE"
+  ]
+}
