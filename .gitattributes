@@ -1,0 +1,5 @@
+# Keep installed script hashes and executable headers consistent across checkouts.
+*.mjs text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+LICENSE text eol=lf
