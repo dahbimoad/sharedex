@@ -1,0 +1,17 @@
+# Local agent instructions, memory and client settings
+/.context/
+/.claude/
+/.codex/
+/AGENTS.md
+/CLAUDE.md
+/.shared-context-setup.lock
+
+# Temporary homes and permission helpers created by the test suite
+/f */
+/q */
+
+# Local tooling and package archives
+node_modules/
+*.tgz
+.env
+.env.*
