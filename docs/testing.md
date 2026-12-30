@@ -9,7 +9,16 @@ node --test --test-concurrency=3
 These tests create disposable client settings and projects inside the source
 folder. Use a short writable path on Windows. The test runner needs PowerShell
 on Windows and Git on every platform. A busy machine can exceed the time limit
-for shell scans. Run `node --test context.test.mjs` to check that case separately.
+for shell scans. If a handoff reminder is missed during a Git snapshot, run the
+two affected files one at a time.
+
+```sh
+node --test --test-concurrency=1 context.test.mjs nested.test.mjs
+```
+
+A passing serial run does not establish that a reminder will fire under load.
+Sharedex skips incomplete scans. Check the handoff yourself after shell edits
+on a busy machine. See [scan limits](maintenance.md#limits).
 
 Use a writable source checkout with Node 24 or newer and Git. The test files run
 in parallel. To run one file, use a command such as `node --test scope.test.mjs`.
